@@ -329,3 +329,4 @@ AIエージェント運用で大事なのは、注意書きを増やすことで
 GitHub：https://github.com/rin1101312-debug/ai-agent-operations-audit
 
 AIエージェント運用監査の相談はXのDMで受け付けます。モニター監査は49,800円（税別）で、事例化の許可と感想をいただく前提です。通常の診断＋差し替えは198,000円（税別）です。X：@rin_agent_audit
+サービス説明（note）: https://note.com/rin_agent_audit/n/n336cd8a35aea
